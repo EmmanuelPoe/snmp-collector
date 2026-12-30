@@ -1,6 +1,6 @@
 pysnmp==7.1.29
 pyasn1==0.6.5
-pyarrow==25.0.1
+pyarrow==26.0.1
 httpx==0.28.1
 pydantic-settings==2.15.0
 pytest==9.1.1
